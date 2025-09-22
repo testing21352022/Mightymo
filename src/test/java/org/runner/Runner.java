@@ -43,7 +43,7 @@ public class Runner extends Registration {
 		soft.assertEquals(actualURL, expectedURL, "URL has been not verified");
 		Registration R = new Registration();
 
-		driver.findElement(By.xpath("//button[@class='mfp-close']")).click();
+//		driver.findElement(By.xpath("//button[@class='mfp-close']")).click();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(50));
 		Login l = new Login();
 		l.getLoginBtn().click();
@@ -129,7 +129,7 @@ public class Runner extends Registration {
 //			e.printStackTrace();
 //		}
 
-		driver.findElement(By.xpath("//button[@class='mfp-close']")).click();
+//		driver.findElement(By.xpath("//button[@class='mfp-close']")).click();
 		Login l = new Login();
 		l.getLoginBtn().click();
 		l.getUsername().sendKeys(username);

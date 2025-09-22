@@ -7,7 +7,6 @@
         <methods>
           <include name="product"/>
           <include name="quit"/>
-          <include name="login1" invocation-numbers="0"/>
           <include name="browserLunch"/>
         </methods>
       </class> <!-- org.runner.Runner -->
